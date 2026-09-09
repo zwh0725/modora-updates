@@ -3,17 +3,19 @@
   "appId": "modora-manager",
   "channel": "stable",
   "latest": {
-    "version": "0.1.91",
-    "title": "MODORA 0.1.91",
-    "publishedAt": "2026-08-31T18:21:00Z",
+    "version": "0.1.92",
+    "title": "MODORA 0.1.92",
+    "publishedAt": "2026-09-09T20:13:05.475Z",
     "mandatory": false,
     "notes": [
-      "修复了 MOD 预设问题"
+      "更新五款游戏本地头像资源与透明背景显示",
+      "异环新增灵可 Linko，置于角色列表顶部",
+      "更新异环功能性和 UI 图标"
     ],
-    "releaseUrl": "https://github.com/zwh0725/modora-updates/releases/tag/v0.1.91",
+    "releaseUrl": "https://github.com/zwh0725/modora-updates/releases/tag/v0.1.92",
     "assetType": "nsis",
-    "assetUrl": "https://github.com/zwh0725/modora-updates/releases/download/v0.1.91/MODORA-Setup-0.1.91-x64.exe",
-    "sha256": "522d9732eb0a6d927eeee2ef1c2b9df4b3fe6156c1c7ea48baf97c50b467db5f",
-    "assetSize": 255784228
+    "assetUrl": "https://github.com/zwh0725/modora-updates/releases/download/v0.1.92/MODORA-Setup-0.1.92-x64.exe",
+    "sha256": "1d5486d8f97f48888a9212362f2cacf893eecb27b8e764cd01f37ba96338be52",
+    "assetSize": 273105225
   }
 }
